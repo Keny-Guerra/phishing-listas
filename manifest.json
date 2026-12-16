@@ -5,16 +5,16 @@
     "bloqueo": {
       "version": "2026-12-16",
       "archivo": "bloqueo.bin",
-      "bytes": 424,
-      "n": 106,
-      "sha256": "36d560c3bdbb875d65b6515efdceae0fa993cc56b9c4a73fb40ddec623ac527c"
+      "bytes": 744,
+      "n": 186,
+      "sha256": "eca295759acd2e1110ff7da22be4e116ad8dac6b3d46b8d6d44f7aea127760fb"
     },
     "bloqueo_urls": {
       "version": "2026-12-16",
       "archivo": "bloqueo_urls.bin",
-      "bytes": 644,
-      "n": 161,
-      "sha256": "a0007ec3ef822b26553abb801479344cd38b6869c8c9c29f00eb1735f8fff6dd"
+      "bytes": 292,
+      "n": 73,
+      "sha256": "44096a02fd59b34a5a80c78a122c94f8c1acd9bee0d0cfdcf6de9adfeaf8b2b4"
     },
     "permitidos": {
       "version": "2026-12-16",
@@ -35,8 +35,8 @@
   "estadisticas": {
     "urls_feed": 300,
     "descartadas": 0,
-    "hosts_bloqueo": 106,
-    "urls_bloqueo": 161,
+    "hosts_bloqueo": 186,
+    "urls_bloqueo": 73,
     "permitidos": 100000,
     "colisiones": 0
   }
