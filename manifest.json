@@ -1,27 +1,27 @@
 {
   "schema": 1,
-  "generado": "2026-12-24",
+  "generado": "2026-12-25",
   "listas": {
     "bloqueo": {
-      "version": "2026-12-24",
+      "version": "2026-12-25",
       "archivo": "bloqueo.bin",
-      "bytes": 336,
-      "n": 84,
-      "sha256": "2eed4043782d99776d8bc4faf554852e73e9733d7ae25779f36f76f0f49b7159"
+      "bytes": 396,
+      "n": 99,
+      "sha256": "a01999c835bfc8e08d3d9f77f0b16477ea0719e264faaecc38f7d7fc5a00a501"
     },
     "bloqueo_urls": {
-      "version": "2026-12-24",
+      "version": "2026-12-25",
       "archivo": "bloqueo_urls.bin",
-      "bytes": 756,
-      "n": 189,
-      "sha256": "b2f90cac0923fdb7b8b430ed765173d25288e9c77cfdd2caa30b24c2a4414f21"
+      "bytes": 664,
+      "n": 166,
+      "sha256": "0bea75807ce7e1638e461a37a580b1727fa038fc7047ab898e2c47ecf1a812c4"
     },
     "permitidos": {
-      "version": "2026-12-24",
+      "version": "2026-12-25",
       "archivo": "permitidos.bin",
       "bytes": 400000,
       "n": 100000,
-      "sha256": "4a3510a8539d23923f66453cd85103833a2a2b131f21cdac7f58c5636f6d2e10"
+      "sha256": "d628a22ba58a6a12f267084e0c79ce1674f92d45d100d1e8033eab3fe4700b87"
     }
   },
   "modelo": {
@@ -35,8 +35,8 @@
   "estadisticas": {
     "urls_feed": 300,
     "descartadas": 0,
-    "hosts_bloqueo": 84,
-    "urls_bloqueo": 189,
+    "hosts_bloqueo": 99,
+    "urls_bloqueo": 166,
     "permitidos": 100000,
     "colisiones": 0
   }
